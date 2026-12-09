@@ -10,7 +10,7 @@
 //  Access code : printer screen -> Settings -> Network / WLAN -> Access Code (8 chars)
 //  Serial      : printer screen -> Settings -> Device / About  (or Bambu Studio -> Device)
 #define PRINTER_IP          "10.34.150.238"
-#define PRINTER_SERIAL      "03919C441901723"
+#define PRINTER_SERIAL      "888888888888888"
 #define PRINTER_ACCESS_CODE "6603f6f2"
 
 // Clock on idle screen: offset from UTC in seconds (India = 19800)
