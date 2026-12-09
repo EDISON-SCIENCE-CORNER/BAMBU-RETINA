@@ -106,10 +106,6 @@ Every Bambu Lab printer runs an MQTT server on your local network. Bambu Retina 
 | `rc=4` or `rc=5` | Wrong access code, or try enabling LAN Only + Developer Mode on newer firmware |
 | Stickers can't be uploaded | Use the partition scheme **16M Flash (3MB APP/9.9MB FATFS)** |
 
-## Credits and license
-
-- The extruder shell is a remix of **BIGTREETECH's open-source A1 Shell Classic** ([bigtreetech on GitHub](https://github.com/bigtreetech)), licensed **CC BY-NC-SA 4.0**. The remix is shared under the same licence: credit required, **non-commercial use only**, share-alike.
-- Display: Waveshare ESP32-S3-Touch-AMOLED-1.43.
 
 ## Support
 
